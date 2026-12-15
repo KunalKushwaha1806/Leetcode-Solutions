@@ -108,6 +108,7 @@ Feel free to reach out if you have questions or suggestions!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/2029-stone-game-ix/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -535,6 +536,7 @@ Feel free to reach out if you have questions or suggestions!
 | [1254-number-of-closed-islands](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -625,6 +627,7 @@ Feel free to reach out if you have questions or suggestions!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -674,6 +677,7 @@ Feel free to reach out if you have questions or suggestions!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
