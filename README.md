@@ -794,6 +794,7 @@ Feel free to reach out if you have questions or suggestions!
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
