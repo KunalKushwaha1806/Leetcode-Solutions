@@ -289,6 +289,7 @@ Feel free to reach out if you have questions or suggestions!
 | [0176-second-highest-salary](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0584-find-customer-referee](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0584-find-customer-referee/) | Easy |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0595-big-countries/) | Easy |
 | [0620-not-boring-movies](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1068-product-sales-analysis-i/) | Easy |
