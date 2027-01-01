@@ -409,6 +409,7 @@ Feel free to reach out if you have questions or suggestions!
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1201-ugly-number-iii](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
@@ -969,4 +970,8 @@ Feel free to reach out if you have questions or suggestions!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/KunalKushwaha1806/Leetcode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
